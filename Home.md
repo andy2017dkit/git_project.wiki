@@ -4,5 +4,6 @@ This wiki contains additional development information and links for my fourth ye
 Useful sites and tutorials
 Bootstrap (https://www.youtube.com/watch?v=gqOEoUR5RHg)
 
-
+Possible date/time picker 
+http://demos.telerik.com/kendo-ui/datepicker/api
 
