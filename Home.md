@@ -4,6 +4,14 @@ This wiki contains additional development information and links for my fourth ye
 
 [experimental](https://github.com/andy2017dkit/git_project/tree/master/experimental)
 
+in here are elements of the app that i have been working on that may not make it into the final app
+included in here are:
+
+notify- a sample html5 notification
+
+
+lisghtslider/master- configuration page in which i was trying to utilize the kendo date/time picker with a notification
+
 
 
 
