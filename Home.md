@@ -2,6 +2,10 @@ Welcome to the git_project wiki!
 This wiki contains additional development information and links for my fourth year project Pill-Aware  . For all code-related documentation, please refer to the bundled documentation in repository or download.
 
 
+[newconfiguration_design](https://github.com/andy2017dkit/git_project/tree/master/newconfiguration_design)
+
+Contains configuration page where i attempt get the timepicker integrated with a new design
+
 [experimental](https://github.com/andy2017dkit/git_project/tree/master/experimental)
 
 in here are elements of the app that i have been working on that may not make it into the final app
