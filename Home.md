@@ -1,6 +1,16 @@
 Welcome to the git_project wiki!
 This wiki contains additional development information and links for my fourth year project Pill-Aware  . For all code-related documentation, please refer to the bundled documentation in repository or download.
 
+**Repository explained**
+
+[cron](https://github.com/andy2017dkit/git_project/tree/master/cron)
+
+This is the latest configuration screen,using php as a backend.Trying to implement a cron job to alert the user to take a pill every day at a certain time.
+At the moment its sending an email but it the coming weeks this will be altered to send a notification
+
+
+[configuration screen](https://github.com/andy2017dkit/git_project/tree/master/Configuration%20screens)
+Contains first iteration of front end configuration screens with drag and drop carousel
 
 [newconfiguration_design](https://github.com/andy2017dkit/git_project/tree/master/newconfiguration_design)
 
@@ -15,15 +25,6 @@ notify- a sample html5 notification
 
 
 lisghtslider/master- configuration page in which i was trying to utilize the kendo date/time picker with a notification
-
-
-
-
-
-
-
-
-
 
 
 
