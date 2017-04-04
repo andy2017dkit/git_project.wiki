@@ -29,7 +29,7 @@ lisghtslider/master- configuration page in which i was trying to utilize the ken
 
 
 
-Useful sites and tutorials  
+**Useful sites and tutorials  **
 
 
 Bootstrap (https://www.youtube.com/watch?v=gqOEoUR5RHg)
