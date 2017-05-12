@@ -4,7 +4,8 @@ This wiki contains additional development information and links for my fourth ye
 **Application Frontend**
 
 The applications frontend for configuration is built using Bootstrap, HTML5, CSS and JavaScript. 
-The notification is built using android studio
+The notification is built using android studio.
+
 **Application Backend**
 
 The backend of the application is built using PHP, on a Linux Ubuntu server. This is to be hosted with Amazon Web Services launching E2 instance with a MySQL database
