@@ -1,6 +1,11 @@
 Welcome to the git_project wiki!
 This wiki contains additional development information and links for my fourth year project Pill-Aware  . For all code-related documentation, please refer to the bundled documentation in repository or download.link to project [mahara](https://mahara.dkit.ie/view/view.php?t=sNqRaFX1MCKzu7nb3tv8)
 
+Application Frontend
+The applications frontend for configuration is built using Bootstrap, HTML5, CSS and JavaScript. 
+Application Backend
+The backend of the application is built using PHP, on a Linux Ubuntu server. This isto be hosted with Amazon Web Services launching E2 instance with a MySQL database
+
 
 **Repository explained**
 
@@ -28,9 +33,9 @@ notify- a sample html5 notification
 lisghtslider/master- configuration page in which i was trying to utilize the kendo date/time picker with a notification
 
 
+getSampleData -retrieving data from a sqldatabase and loading in an android app
 
-
-
+androidNotification experimental notification with buttons
 **Useful sites and tutorials  **
 
 
