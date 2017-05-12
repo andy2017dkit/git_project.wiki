@@ -39,7 +39,8 @@ lisghtslider/master- configuration page in which i was trying to utilize the ken
 
 getSampleData -retrieving data from a sqldatabase and loading in an android app
 
-androidNotification experimental notification with buttons
+androidNotification experimental notification with buttons.
+
 **Useful sites and tutorials  **
 
 
