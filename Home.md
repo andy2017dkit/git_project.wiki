@@ -1,10 +1,13 @@
 Welcome to the git_project wiki!
 This wiki contains additional development information and links for my fourth year project Pill-Aware  . For all code-related documentation, please refer to the bundled documentation in repository or download.link to project [mahara](https://mahara.dkit.ie/view/view.php?t=sNqRaFX1MCKzu7nb3tv8)
 
-Application Frontend
+**Application Frontend**
+
 The applications frontend for configuration is built using Bootstrap, HTML5, CSS and JavaScript. 
-Application Backend
-The backend of the application is built using PHP, on a Linux Ubuntu server. This isto be hosted with Amazon Web Services launching E2 instance with a MySQL database
+The notification is built using android studio
+**Application Backend**
+
+The backend of the application is built using PHP, on a Linux Ubuntu server. This is to be hosted with Amazon Web Services launching E2 instance with a MySQL database
 
 
 **Repository explained**
@@ -50,3 +53,10 @@ http://stackoverflow.com/questions/18737407/how-to-create-cron-job-using-php
 info on websockets  
 http://stackoverflow.com/questions/31035467/push-notification-is-websocket-mandatory
 http://www.abrandao.com/2013/06/websockets-html5-php/
+
+
+How to build a notification
+http://www.vogella.com/tutorials/AndroidNotifications/article.html
+
+Pulling data from a database Android
+http://www.geeks.gallery/retrieve-data-from-mysql-database-using-php-and-displaying-it-by-tableview-in-android/
